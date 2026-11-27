@@ -1,4 +1,4 @@
-# 📊 Superstore Sales Analysis – Power BI Dashboard
+#  Superstore Sales Analysis – Power BI Dashboard
 
 ##  Project Overview
 
